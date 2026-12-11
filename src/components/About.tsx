@@ -37,7 +37,7 @@ export default function About() {
                   <div className="flex mb-5 text-base text-slate-500 leading-10">
                     Hello! I'm Khaled Eljanoudi, a full-stack software developer
                     with experience building production-ready web applications
-                    from the ground up. I work across the stack — architecting
+                    from the ground up. I work across the stack, architecting
                     Laravel backends with Filament CMS, crafting responsive
                     frontends with Next.js, React, TypeScript, and Tailwind CSS,
                     and integrating databases like MySQL and MongoDB. I take

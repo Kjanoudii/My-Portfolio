@@ -37,7 +37,7 @@ export default function Home() {
       name: "State of Art Studio",
       type: "NEXT.JS 15, .NET 9, POSTGRESQL & DOCKER",
       link: "https://state-of-art.dsrpt.tech/",
-      description: `Full-stack platform for a Kuwaiti creative art studio — covering workshop bookings, a product shop, private event management, and a comprehensive admin CMS. The frontend is built in Next.js 15 with a fully custom design system: bilingual (Arabic/English) and tailored to the studio's brand identity. The backend is a .NET 9 Web API backed by PostgreSQL and EF Core, containerised with Docker Compose and deployed behind Caddy on a VPS.
+      description: `Full-stack platform for a Kuwaiti creative art studio, covering workshop bookings, a product shop, private event management, and a comprehensive admin CMS. The frontend is built in Next.js 15 with a fully custom design system: bilingual (Arabic/English) and tailored to the studio's brand identity. The backend is a .NET 9 Web API backed by PostgreSQL and EF Core, containerised with Docker Compose and deployed behind Caddy on a VPS.
 
 Key features include a UPayments-integrated checkout for workshops, shop orders, and private events; a gift card system with auto-issued codes on purchase and balance redemption at checkout; a discount and promo code engine; a team roles and permissions system; a colour-coded activity audit log; and a website section editor for managing homepage content. The admin dashboard covers orders, bookings, customers, products, promotions, private event approvals, and team management.`,
     },
