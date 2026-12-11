@@ -6,7 +6,7 @@ import { BsCheckCircle } from "react-icons/bs";
 import { MdKeyboardArrowRight } from "react-icons/md";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { library } from "@fortawesome/fontawesome-svg-core";
-import { FaRegEnvelope } from "react-icons/fa";
+import { FaRegEnvelope, FaDownload } from "react-icons/fa";
 
 import githubIcon from "../assets/images/icons8-github.png";
 import { faSquareGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons";
@@ -93,6 +93,19 @@ export default function Profile() {
                  items-center"
             >
               <FaRegEnvelope className="me-2 text-sm " /> Contact Me
+            </a>
+            <a
+              href="/Khaled-Al-Janoudi-CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              download
+              className="py-2 px-5 font-semibold tracking-wide border align-middle
+               duration-500 text-base text-center
+               bg-transparent hover:bg-indigo-600 border-indigo-600
+                text-indigo-600 hover:text-white rounded-md me-2 mt-2 inline-flex
+                 items-center"
+            >
+              <FaDownload className="me-2 text-sm " /> Download CV
             </a>
           </div>
         </div>
