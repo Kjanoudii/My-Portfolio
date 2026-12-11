@@ -1,3 +1,4 @@
+/* eslint-disable react/no-unescaped-entities */
 import React from 'react'
 import Image from 'next/image';
 import mapIcon from "../assets/images/icons8-map-64.png";
@@ -6,7 +7,7 @@ const ContactSection = () => {
   return (
     <section className=" my-14 md:ml-56 md:py-6 h-full container mx-auto">
       <h6 className="font-bold uppercase mb-5 text-indigo-600">
-        Dont hesitate to hit me up 👇
+        Don't hesitate to hit me up 👇
       </h6>
 
       <div className=" flex flex-col lg:flex-row justify-center md:gap-10 w-4/6">

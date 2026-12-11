@@ -131,7 +131,7 @@ Key features include a UPayments-integrated checkout for workshops, shop orders,
       description: `AORA-MEMES is a React Native Expo application that uses Appwrite as 
       the backend. Users can log in, view short videos and meme videos, and post/create 
       their own short videos. This project demonstrates my ability to develop mobile 
-      applications with dynamic content and u ser interactions using modern technologies.
+      applications with dynamic content and user interactions using modern technologies.
      
       `,
     },

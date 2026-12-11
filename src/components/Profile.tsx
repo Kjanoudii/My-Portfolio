@@ -1,3 +1,4 @@
+/* eslint-disable react/no-unescaped-entities */
 import React from "react";
 import Image from "next/image";
 import myPic from "../assets/images/img.jpg";
@@ -39,7 +40,7 @@ export default function Profile() {
             Full Stack <br /> Developer
           </h1>
           <p className="text-slate-500 text-lg max-w-xl">
-            Hi, Im Khaled Eljanoudi. A passionate Full Stack <br />
+            Hi, I'm Khaled Eljanoudi. A passionate Full Stack <br />
             Developer based in Kuwait
             <FontAwesomeIcon
               icon={faMapPin}
