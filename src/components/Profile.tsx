@@ -39,6 +39,10 @@ export default function Profile() {
           >
             Full Stack <br /> Developer
           </h1>
+          <p className="text-indigo-600 font-semibold text-lg mb-3 max-w-xl">
+            Building production-ready web & mobile products for clients across
+            Kuwait.
+          </p>
           <p className="text-slate-500 text-lg max-w-xl">
             Hi, I'm Khaled Eljanoudi. A passionate Full Stack <br />
             Developer based in Kuwait

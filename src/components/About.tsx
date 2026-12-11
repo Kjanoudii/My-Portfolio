@@ -47,6 +47,31 @@ export default function About() {
                     on delivering complete, polished products that are fast,
                     scalable, and easy for clients to manage.
                   </div>
+
+                  <div className="flex flex-wrap gap-2">
+                    {[
+                      "C#",
+                      ".NET 9",
+                      "Laravel",
+                      "Next.js",
+                      "React",
+                      "TypeScript",
+                      "Tailwind CSS",
+                      "PostgreSQL",
+                      "MySQL",
+                      "MongoDB",
+                      "Prisma",
+                      "Docker",
+                    ].map((skill) => (
+                      <span
+                        key={skill}
+                        className="text-sm font-medium text-indigo-600 bg-indigo-50
+                         border border-indigo-100 rounded-full px-3 py-1"
+                      >
+                        {skill}
+                      </span>
+                    ))}
+                  </div>
                 </div>
               </div>
             </div>
